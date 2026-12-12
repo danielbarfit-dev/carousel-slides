@@ -653,10 +653,10 @@
     {
         "file": "reel-39m-a2.mp4",
         "original": "לעלותלרדתקוויזואלילטרייל.mp4",
-        "bytes": 14424918,
-        "mb": 13.8,
-        "sha256": "c28b724d56d30c2a9036b2c59daded5f9ba984f4436137a271590377a3009744",
-        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/2348ff37e09c9a134a5199ca3c03c1dd2bb31555/reels/reel-39m-a2.mp4",
+        "bytes": 19309490,
+        "mb": 18.4,
+        "sha256": "0144ea0d5d4b80ea044cc17153b86c4b6b734c0f6dd4274adc36f3120a1e42b9",
+        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/aceb7db43d47a2c31ceaea9d23ec7c88fd640836/reels/reel-39m-a2.mp4",
         "source": "Instagram CDN copy of the posted reel, downloaded 2026-10-04",
         "raw_file": "reel-39.mp4",
         "raw_url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/main/reels/reel-39.mp4",
@@ -682,7 +682,18 @@
                 "measured": "2026-10-10",
                 "created": "2026-10-15"
             }
-        ]
+        ],
+        "previous_sha256": "c28b724d56d30c2a9036b2c59daded5f9ba984f4436137a271590377a3009744",
+        "previous_url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/2348ff37e09c9a134a5199ca3c03c1dd2bb31555/reels/reel-39m-a2.mp4",
+        "previous_bytes": 14424918,
+        "graphics_fix": {
+            "date": "2026-12-12",
+            "source": "rotation 169",
+            "video_from": "לעלות לרדת במשקל - גרפיקה מתוקנת.mp4",
+            "video_from_sha256": "c9b91b79274a60204f41921f2f79808b61a91ebd35f7b44114c644a0e4c2aa5e",
+            "audio": "unchanged, copied from previous_url file",
+            "backup": "video-work/scheduler/reelswap1212/originals/"
+        }
     },
     {
         "file": "reel-40m.mp4",
@@ -2421,11 +2432,11 @@
     {
         "file": "reel-77m.mp4",
         "original": "פחמימות חלבונים שומנים - גרסה 1 - כל הפלטפורמות.mp4",
-        "bytes": 20027850,
-        "mb": 19.1,
-        "sha256": "64911cacb2a1eecc6a77b5f93f67511da72a3fa35130ec629a203591e7043b1c",
+        "bytes": 46547165,
+        "mb": 44.4,
+        "sha256": "6cbc633dc8054fdb6fb7cfe4c4b25cf4321354100559cc74be26f9b9911188e7",
         "duration_seconds": 14.166667,
-        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/8876fb791e9b9d87b8b996a94e14caa0b2ad0d0e/reels/reel-77m.mp4",
+        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/aceb7db43d47a2c31ceaea9d23ec7c88fd640836/reels/reel-77m.mp4",
         "raw_file": null,
         "raw_url": null,
         "raw_drive_id": "1G90bqxUzpnXkvnnG3rycP0xSrNoOl33m",
@@ -2439,7 +2450,18 @@
         "source": "batch2 picks 28.10",
         "first_airing": true,
         "flags": [],
-        "fixed": "2026-11-29: fats labels were reversed in the video; replaced by badges, green good over almonds/avocado/olives, red bad over butter/mayo/cream; independent check PASS (3rd round)"
+        "fixed": "2026-11-29: fats labels were reversed in the video; replaced by badges, green good over almonds/avocado/olives, red bad over butter/mayo/cream; independent check PASS (3rd round)",
+        "previous_sha256": "64911cacb2a1eecc6a77b5f93f67511da72a3fa35130ec629a203591e7043b1c",
+        "previous_url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/8876fb791e9b9d87b8b996a94e14caa0b2ad0d0e/reels/reel-77m.mp4",
+        "previous_bytes": 20027850,
+        "graphics_fix": {
+            "date": "2026-12-12",
+            "source": "rotation 103",
+            "video_from": "שומנים פחמימות חלבונים לחיטוב - גרפיקה מתוקנת.mp4",
+            "video_from_sha256": "1ae0dfe42dea6f70230ffc666e77583cef8dbba127d2d2c3a88726deb1d43e1b",
+            "audio": "unchanged, copied from previous_url file",
+            "backup": "video-work/scheduler/reelswap1212/originals/"
+        }
     },
     {
         "file": "reel-85m.mp4",
@@ -3203,11 +3225,11 @@
     {
         "file": "reel-126m.mp4",
         "original": "להשמיןלהתחטבטריילמחשבון.mp4",
-        "bytes": 14378249,
-        "mb": 13.7,
-        "sha256": "1895a748ce5b380dc40839b308b9549bd454b8b784fe5101bb3e4475ff092020",
+        "bytes": 19247683,
+        "mb": 18.4,
+        "sha256": "3b321f9bf7ec7d0e087dd453e1b18fb89a0a344f82a4e1128354c337d8aefd62",
         "duration_seconds": 14.1,
-        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/dc4f577cd136fb6e15160551fa71da106d04d5a2/reels/reel-126m.mp4",
+        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/aceb7db43d47a2c31ceaea9d23ec7c88fd640836/reels/reel-126m.mp4",
         "raw_file": null,
         "raw_url": null,
         "raw_drive_id": "1kN3dvE0nlBSV75bKdpBUTkMMJySoT7UR",
@@ -3222,7 +3244,18 @@
         "first_airing": true,
         "flags": [
             "audio_sfx_only (56% digital silence)"
-        ]
+        ],
+        "previous_sha256": "1895a748ce5b380dc40839b308b9549bd454b8b784fe5101bb3e4475ff092020",
+        "previous_url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/dc4f577cd136fb6e15160551fa71da106d04d5a2/reels/reel-126m.mp4",
+        "previous_bytes": 14378249,
+        "graphics_fix": {
+            "date": "2026-12-12",
+            "source": "rotation 004",
+            "video_from": "להתחטב להשמין - גרפיקה מתוקנת.mp4",
+            "video_from_sha256": "7011eba1cbfa4adafc921a4c0c664cb7b79d3f44b4a9e6ec1e1bc00d5edd0fd9",
+            "audio": "unchanged, copied from previous_url file",
+            "backup": "video-work/scheduler/reelswap1212/originals/"
+        }
     },
     {
         "file": "reel-127m.mp4",
