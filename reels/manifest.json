@@ -822,9 +822,9 @@
     {
         "file": "same-food-goal-reedit.mp4",
         "original": "same-food-goal-reedit.mp4",
-        "bytes": 16543992,
-        "mb": 15.8,
-        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/e102e6f763b293ff68a5e2d1235725f520935171/reels/same-food-goal-reedit.mp4",
+        "bytes": 20993600,
+        "mb": 20.0,
+        "url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/9f1bcefd247ee11789c381042dfd389e35185d66/reels/same-food-goal-reedit.mp4",
         "audio": "ducked",
         "track": "Captain Joz - Haunted - No Lead Vocals.mp3",
         "reedit_of": "לעלותלרדתקוויזואלילטרייל.mp4",
@@ -838,9 +838,21 @@
         "topic_line": "אותו אוכל, מטרה אחרת: לעלות או לרדת במשקל",
         "hook_text": "אותו אוכל, מטרה אחרת: לעלות או לרדת במשקל",
         "duration_seconds": 16.1,
-        "sha256": "8970612f3bcb0fdc7922820e563d27fd8df23e39b0bc3762df1c28cf3d526f26",
+        "sha256": "f422f11f2f3af804daea70da18c0287788393fb2bc93d441e6a82f48ffe6ffd0",
         "source": "RE2 approved RE1b look, own-source teaser and licensed bed, 2026-10-15",
-        "approved_sample_reused": false
+        "approved_sample_reused": false,
+        "previous_sha256": "8970612f3bcb0fdc7922820e563d27fd8df23e39b0bc3762df1c28cf3d526f26",
+        "previous_url": "https://raw.githubusercontent.com/danielbarfit-dev/carousel-slides/e102e6f763b293ff68a5e2d1235725f520935171/reels/same-food-goal-reedit.mp4",
+        "previous_bytes": 16543992,
+        "graphics_fix": {
+            "date": "2026-12-12",
+            "source": "same-food-goal-reedit (169/39m footage)",
+            "video_from": "אותו אוכל מטרה אחרת - גרפיקה מתוקנת.mp4",
+            "video_from_sha256": "e7e5e3d998191fa9e58c31ce0417faa056733edc714e35b0cc3e79ae441b86c1",
+            "audio": "unchanged, copied from previous_url file",
+            "backup": "video-work/scheduler/reelswap1212/originals/",
+            "check": "reelfix-2026-12-12/work/CHECK-SFG-FIXED.md PASS 7/7"
+        }
     },
     {
         "file": "fruit-cut-reedit.mp4",
